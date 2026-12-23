@@ -24,6 +24,7 @@
 ## 페이지
 - [커넬 리부트 첫 화면](https://kernelreboot.com/): 차이, 대상, 하루 일정, 1년 커리큘럼, 관리 방식, 강사진, 수강료, 자주 묻는 질문
 - [리부트 칼럼](https://kernelreboot.com/column/): 재수 공부법과 재수종합반 이야기
+- [혼자 할 수 있는 학생이라면 독학으로 가세요](https://kernelreboot.com/column/self-study-or-class/): 독학재수와 재수종합반을 고르는 기준, 일주일 자가 점검, 2028 수능에서 달라지는 과목, 상담 때 물어볼 질문
 - [수업을 들을 땐 알겠는데 문제는 왜 안 풀릴까요](https://kernelreboot.com/column/same-day-check/): 그날 배운 내용을 그날 확인하는 오후 복습 클리닉
 - [평택 재수학원, 인강과 대형 반이 맞지 않는 학생이 있습니다](https://kernelreboot.com/column/pyeongtaek-jaesu-2027/)
 - [커넬 리부트 블로그](https://blog.naver.com/miraeedu1130)
