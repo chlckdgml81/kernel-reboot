@@ -25,6 +25,7 @@
 ## 페이지
 - [커넬 리부트 첫 화면](https://kernelreboot.com/): 차이, 대상, 하루 일정, 1년 커리큘럼, 관리 방식, 강사진, 수강료, 자주 묻는 질문
 - [리부트 칼럼](https://kernelreboot.com/column/): 재수 공부법과 재수종합반 이야기
+- [문제집을 사기 전에 빈칸부터 찾으세요 — 노베이스 재수의 첫 8주](https://kernelreboot.com/column/nobase-first-8weeks/): 1월·2월 8주 동안 국어·수학·영어 공부 순서, 매일 확인하는 방법, 2월 말 점검 기준, 커넬 리부트 기초 학기(R1)
 - [재수생도 2028 수능특강은 새 책으로 시작하세요](https://kernelreboot.com/column/ebs-2028/): 2027 수능 EBS 연계율(국어 53.3%·수학 50%·영어 55.6%), 2028 수능특강 교재 구성과 1월 말 출간, 재수생이 작년 EBS 교재로 연계 공부를 하면 안 되는 이유, 통합사회·통합과학 준비
 - [혼자 할 수 있는 학생이라면 독학으로 가세요](https://kernelreboot.com/column/self-study-or-class/): 독학재수와 재수종합반을 고르는 기준, 일주일 자가 점검, 2028 수능에서 달라지는 과목, 상담 때 물어볼 질문
 - [수업을 들을 땐 알겠는데 문제는 왜 안 풀릴까요](https://kernelreboot.com/column/same-day-check/): 그날 배운 내용을 그날 확인하는 오후 복습 클리닉
