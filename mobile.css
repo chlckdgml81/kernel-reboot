@@ -46,3 +46,13 @@ html .dir{grid-template-columns:72px minmax(0,1fr);gap:14px;padding:18px}html .d
 html .tc ul{font-size:14px}html .tc .sj{font-size:13px}
 html .cta .btns .btn{flex:1 1 100%;justify-content:center;min-height:54px;font-size:17px}
 }
+/* 줄바꿈(휴대전화에서만 적용, PC는 그대로): k-l은 한 줄 단위, k-n은 끊지 않는 말 */
+k-l{display:block}
+@media(max-width:760px){
+html body k-n{white-space:nowrap!important}
+html .clist span{display:block}
+html .acrule{grid-template-columns:minmax(0,1fr)}
+html main h1,html main h2,html main h3,html main h4,html .hero h1,html k-l,html .lead,html .t *,html .hero p,html .dir li,html .addon,html .sgrid a *,html #nlist a *,html .tc li,html summary,html .clist b,html .clist span,html .three p,html .fitg p,html .who p,html .day p,html .rd p,html .note,html .mapn,html .cta p,html footer .wrap{text-wrap:balance}
+html main p,html main li,html main dd,html main td{text-wrap:pretty}
+html main p.lead,html main .three p,html main .fitg p,html main .who p,html main .rd p,html main .note,html main .tc li{text-wrap:balance}
+}
