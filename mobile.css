@@ -1,0 +1,37 @@
+/* 커넬 리부트 휴대전화용 디자인 — 모든 페이지가 함께 씁니다 (2026-12-28) */
+@media(max-width:760px){
+/* 연락 바로가기: 글을 가리지 않게 화면 맨 아래 한 줄로 */
+html .qbar{left:0;right:0;bottom:0;flex-direction:row;border:0;border-top:1px solid #e3e3e3;border-radius:0;padding:5px 4px calc(5px + env(safe-area-inset-bottom));box-shadow:0 -4px 14px rgba(0,0,0,.08)}
+html .qbar a{flex:1;width:auto;padding:4px 0;gap:3px;font-size:12px}
+html .qbar a+a{border:0}
+html .qbar svg{width:30px;height:30px;padding:6px}
+html body{padding-bottom:calc(66px + env(safe-area-inset-bottom));background:#0e0f12}
+html main{display:flow-root}html main,html main+*{background-color:#fff}html footer{background:#0e0f12;padding-bottom:30px}
+/* 머리말: 내리면 로고 줄은 올라가고 메뉴 줄만 남음 */
+html .top{top:-60px}
+html .top .wrap{flex-wrap:wrap;gap:4px 12px;padding-block:9px 6px}
+html .top .nav{display:flex;order:3;flex:0 0 100%;margin:4px 0 0 -9px;padding-right:34px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}
+html .top .nav::-webkit-scrollbar{display:none}
+html .top .nav a{font-size:15px;padding:9px}
+html .xsite{position:absolute;top:12px;right:16px}
+html body:has(.xsite) .top .call{display:none}
+html main section{scroll-margin-top:50px;padding:44px 0}
+/* 비교표: 항목은 왼쪽, 내용은 오른쪽 한 줄로 */
+html .cmp-c{padding:16px 18px}
+html .cmp-c dl>div{display:grid;grid-template-columns:78px minmax(0,1fr);gap:10px;align-items:baseline;padding:8px 0}
+html .cmp-c dt{font-size:13px}html .cmp-c dd{margin:0}
+html .three div{padding:18px}
+html .clist a{padding:16px 18px}
+html #column .clist a:nth-child(n+4){display:none}
+}
+@media(max-width:600px){
+html .glance{display:block;border:1px solid var(--line);border-radius:14px;background:var(--card);padding:4px 16px}
+html .glance div{display:grid;grid-template-columns:64px minmax(0,1fr);gap:10px;align-items:baseline;border:0;border-radius:0;background:none;padding:10px 0}
+html .glance div+div{border-top:1px solid var(--line)}html .glance dd{margin:0}
+html .fitg div{padding:16px 18px;display:grid;grid-template-columns:40px minmax(0,1fr);column-gap:6px}
+html .fitg h3{margin:2px 0 4px}html .fitg h3 br{display:none}html .fitg p{grid-column:2}
+html .day .r{grid-template-columns:70px minmax(0,1fr);gap:10px}html .day .r time{font-size:21px;padding-top:2px}
+html .dir{grid-template-columns:72px minmax(0,1fr);gap:14px;padding:18px}html .dir img{width:72px;height:72px}html .dir h3{font-size:19px}html .dir ul{font-size:15px}
+html .tc ul{font-size:14px}html .tc .sj{font-size:13px}
+html .cta .btns .btn{flex:1 1 100%;justify-content:center;min-height:54px;font-size:17px}
+}
