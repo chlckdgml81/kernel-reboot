@@ -1,4 +1,12 @@
 /* 커넬 리부트 휴대전화용 디자인 — 모든 페이지가 함께 씁니다 (2026-12-28) */
+/* 두 홈페이지를 잇는 단추 (PC·휴대전화 공통) */
+.xsite{white-space:nowrap;position:fixed;right:12px;top:var(--xs-top,84px);z-index:30;display:flex;align-items:center;gap:8px;padding:8px 14px 8px 10px;border-radius:999px;font-size:14px;font-weight:700;text-decoration:none;box-shadow:0 6px 20px rgba(0,0,0,.18);line-height:1.2;transition:transform .15s}
+.xsite:hover,.xsite:focus-visible{transform:translateY(-2px)}
+.xsite .xi{display:grid;place-items:center;width:24px;height:24px;border-radius:50%;flex:none}
+.xsite small{display:block;font-size:11px;font-weight:600;opacity:.75}
+.xsite .xs-short{display:none}
+@media(max-width:640px){.xsite{right:8px;padding:6px 12px 6px 8px;font-size:13px}.xsite small,.xsite .xs-long{display:none}.xsite .xs-short{display:inline}}
+.xsite{background:#c8321e;color:#fff;border:1px solid rgba(255,255,255,.4)}.xsite .xi{background:#fff}.xsite .xi img{height:16px;width:auto;display:block;margin:auto}
 @media(max-width:760px){
 /* 연락 바로가기: 글을 가리지 않게 화면 맨 아래 한 줄로 */
 html .qbar{left:0;right:0;bottom:0;flex-direction:row;border:0;border-top:1px solid #e3e3e3;border-radius:0;padding:5px 4px calc(5px + env(safe-area-inset-bottom));box-shadow:0 -4px 14px rgba(0,0,0,.08)}
@@ -13,8 +21,11 @@ html .top .wrap{flex-wrap:wrap;gap:4px 12px;padding-block:9px 6px}
 html .top .nav{display:flex;order:3;flex:0 0 100%;margin:4px 0 0 -9px;padding-right:34px;scrollbar-width:none;-webkit-mask-image:linear-gradient(90deg,#000 86%,transparent);mask-image:linear-gradient(90deg,#000 86%,transparent)}
 html .top .nav::-webkit-scrollbar{display:none}
 html .top .nav a{font-size:15px;padding:9px}
-html .xsite{position:absolute;top:12px;right:16px}
-html body:has(.xsite) .top .call{display:none}
+/* 다른 홈페이지로 가는 단추: 내려도 오른쪽 위에 늘 보임 */
+html .xsite{position:fixed;top:10px;right:10px;z-index:31}
+html .top .call{display:none}
+html .top .nav{padding-right:136px}
+html.sc .top .nav{-webkit-mask-image:linear-gradient(90deg,#000 calc(100% - 142px),transparent calc(100% - 116px));mask-image:linear-gradient(90deg,#000 calc(100% - 142px),transparent calc(100% - 116px))}
 html main section{scroll-margin-top:50px;padding:44px 0}
 /* 비교표: 항목은 왼쪽, 내용은 오른쪽 한 줄로 */
 html .cmp-c{padding:16px 18px}
