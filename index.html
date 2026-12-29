@@ -264,6 +264,91 @@ footer{background:#0e0f12;color:#9aa0a8;padding:34px 0 90px;font-size:14px}foote
 <footer><div class="wrap"><img src="/img/logo-white.png?v=2" alt="커넬 리부트" width="473" height="153">
 커넬 리부트(커넬리부트) 수능 올케어 재수종합반 · 평택 커넬학원 운영<br>학원 명칭 커넬학원 · 설립·운영자 미래교육주식회사 · 학원 등록번호 제2399호 (경기도평택교육지원청) · 교습과정 보통교과(보습·논술), 진학지도<br>경기도 평택시 <k-n>평택5로20번길 39</k-n> 타임스퀘어 5층 · <k-n>031-656-1130</k-n><br><a href="https://blog.naver.com/miraeedu1130" target="_blank" rel="noopener" style="color:#c6f24e">커넬 리부트 블로그</a></div></footer>
 <script>document.addEventListener("click",function(e){var a=e.target.closest('a[href^="tel:"],a[href^="sms:"],a[href*="pf.kakao.com"],a[href*="blog.naver.com"]');if(!a||!window.gtag)return;var h=a.getAttribute("href"),m=h.indexOf("tel:")===0?"전화":h.indexOf("sms:")===0?"문자":h.indexOf("kakao")>-1?"카카오톡":"블로그";gtag("event","contact_click",{method:m,link_url:a.href})});</script>
+<!-- 커넬학원 재학생 2027 수시 합격 팝업: 두 학생을 한 화면에 (휴대전화 위아래, PC 나란히) -->
+<style>
+@keyframes fade{from{opacity:0}}
+.cong h2,.cong b{font-family:"Noto Sans KR",sans-serif}
+.cong{position:fixed;inset:0;z-index:60;display:none;align-items:center;justify-content:center;padding:12px;background:rgba(10,10,12,.62)}
+.cong.open{display:flex;animation:fade .25s}
+.cbox{position:relative;display:flex;flex-direction:column;width:min(100%,430px);max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);overflow:auto;background:#fffdf6;color:#18181b;border:2px solid #18181b;border-radius:22px;box-shadow:6px 6px 0 #18181b;text-align:center;word-break:keep-all}
+.chd{display:flex;align-items:center;justify-content:center;min-height:46px;padding:0 40px 0 14px;white-space:nowrap;font-size:17px;font-weight:800;letter-spacing:-.3px}
+.cx{position:absolute;top:2px;right:4px;width:44px;height:44px;border:0;background:none;color:#18181b;font-size:26px;line-height:1;cursor:pointer}
+.cstu{color:#fff;background:#1f6b4f;padding:13px 12px 12px;border-top:2px solid #18181b}
+.cstu.s2{background:#7d2240}
+.cwho{margin:0;font-size:15px;font-weight:700;line-height:1.3}
+.cwho small{font-size:13px;font-weight:500;opacity:.92}
+.cstu h2{margin:5px 0 0;color:#f9dc8c;font-size:33px;font-weight:900;line-height:1.15;letter-spacing:-1.2px}
+.cstu .csubh{margin:3px 0 0;font-size:17px;font-weight:700;line-height:1.3;letter-spacing:-.4px}
+.hatsvg{flex:none;width:1.75em;height:auto;margin-right:.35em;transform:rotate(-10deg)}
+.cbox:focus{outline:none}
+.ccs span.pc2{display:none}
+.ccs{list-style:none;margin:10px 0 0;padding:0;display:flex;justify-content:center;gap:7px}
+.ccs li{flex:1 1 0;min-width:0;max-width:104px;padding:6px 3px 7px;border-radius:11px;background:#fff;color:#18181b;line-height:1.25}
+.ccs li.top{background:#fdf0c4}
+.ccs button{position:relative;display:block;width:52px;height:68px;margin:0 auto 5px;padding:0;border:1px solid #d3cdbb;border-radius:4px;background:#fff;overflow:hidden;cursor:zoom-in}
+.ccs img{display:block;width:100%;height:100%;object-fit:cover;object-position:top}
+.ccs i{position:absolute;left:0;right:0;bottom:0;background:#7d2240;color:#fff;font:700 11px/17px "Noto Sans KR",sans-serif}
+.ccs b{display:block;font-size:14px;letter-spacing:-.5px}
+.ccs span{display:block;font-size:12px;letter-spacing:-.5px;color:#4a4a50}
+.cbtn{display:flex;align-items:center;justify-content:center;min-height:46px;margin:11px 14px;border-radius:999px;background:#18181b;color:#fff;font-size:16px;font-weight:700;text-decoration:none}
+.cft{display:flex;border-top:1px solid #e6e3da}
+.cft button{flex:1;min-height:44px;border:0;background:none;font:500 14px "Noto Sans KR",sans-serif;color:#55555c;cursor:pointer}
+.cft button+button{border-left:1px solid #e6e3da;color:#18181b;font-weight:700}
+@media(max-width:759px) and (max-height:620px){.cong{padding:6px}.cbox{max-height:calc(100dvh - 12px)}.chd{min-height:38px;font-size:15px}.cx{top:-3px}.cstu{padding:9px 10px 9px}.cstu h2{font-size:28px;margin-top:2px}.cstu .csubh{font-size:15px;margin-top:1px}.ccs{margin-top:7px}.ccs button{width:38px;height:44px;margin-bottom:3px}.ccs i{font-size:9px;line-height:13px}.ccs li{padding:4px 2px 5px}.cbtn{min-height:40px;margin:7px 12px}.cft button{min-height:40px}}
+@media(max-width:759px) and (min-height:621px) and (max-height:740px){.cong{padding:8px}.cbox{max-height:calc(100dvh - 16px)}.chd{min-height:42px}.cstu{padding:10px 12px 10px}.cstu h2{margin-top:3px;font-size:32px}.ccs{margin-top:8px}.ccs button{width:46px;height:60px}.cbtn{margin:9px 14px}}
+@media(max-width:350px){.cstu h2{font-size:28px}.ccs b{font-size:13px}.ccs span{font-size:11px}}
+@media(min-width:760px){.cbox{width:min(94vw,840px);border-radius:26px;box-shadow:8px 8px 0 #18181b}.chd{min-height:58px;padding:0 50px;font-size:22px}.cx{top:7px;right:10px}.cpair{display:grid;grid-template-columns:1fr 1fr}.cstu{padding:26px 18px 22px}.cstu.s2{border-left:2px solid #18181b}.cwho{font-size:18px}.cwho small{font-size:15px}.cstu h2{font-size:43px;margin-top:10px}.cstu .csubh{font-size:21px;margin-top:6px}.ccs{margin-top:18px;gap:8px}.ccs button{width:76px;height:102px}.ccs li{padding:9px 4px 10px;max-width:118px}.ccs i{font-size:12px;line-height:20px}.ccs b{font-size:16px}.ccs span{font-size:13px;margin-top:2px}.cbtn{width:320px;margin:16px auto}.ccs span.pc2{display:inline}}
+.czoom{position:fixed;inset:0;z-index:80;display:none;align-items:center;justify-content:center;padding:16px;background:rgba(10,10,12,.8)}
+.czoom.open{display:flex}
+.czoom img{max-width:min(92vw,620px);max-height:calc(100vh - 90px);width:auto;height:auto;background:#fff;border-radius:6px;box-shadow:0 10px 30px rgba(0,0,0,.4)}
+.czoom p{position:absolute;left:0;right:0;bottom:14px;margin:0;text-align:center;color:#fff;font-size:14px}
+.czoom button{position:absolute;top:14px;right:14px;width:44px;height:44px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font-size:22px;cursor:pointer}
+</style>
+<div class="cong" id="cong" role="dialog" aria-modal="true" aria-label="커넬학원 재학생 2027학년도 수시 합격">
+  <div class="cbox" tabindex="-1">
+    <div class="chd"><svg class="hatsvg" viewBox="40 26 150 86" aria-hidden="true"><path d="M84 82 Q80 102 120 106 Q160 102 156 82 L156 64 L84 64Z" fill="#18181b"/><path d="M120 32 L186 56 L120 80 L54 56Z" fill="#18181b" stroke="#fff" stroke-width="3"/><circle cx="120" cy="56" r="4" fill="#f4d27a"/><path d="M120 56 Q150 62 168 66 L168 92" fill="none" stroke="#f4d27a" stroke-width="4" stroke-linecap="round"/><path d="M162 92 L174 92 L172 106 L164 106Z" fill="#f4d27a"/></svg>커넬학원 재학생 2027 수시 합격</div>
+    <button class="cx" type="button" data-cclose aria-label="닫기">×</button>
+    <div class="cpair">
+    <section class="cstu">
+      <p class="cwho">백○훈 학생 <small>평택고 · 3년 전 과목 수강</small></p>
+      <h2>서울대 합격</h2>
+      <p class="csubh">고려대·중앙대·경희대까지 4관왕</p>
+      <ul class="ccs"><li class=top><button type="button" data-zoom="/certs/snu.jpg" data-cap="서울대학교 사범대학 지리교육과 합격증" aria-label="서울대학교 사범대학 지리교육과 합격증 크게 보기"><img src="/certs/snu.jpg" alt="" loading="lazy"></button><b>서울대</b><span>지리교육과</span></li><li><button type="button" data-zoom="/certs/ku.jpg" data-cap="고려대학교 사범대학 지리교육과 입학허가통지서" aria-label="고려대학교 사범대학 지리교육과 입학허가통지서 크게 보기"><img src="/certs/ku.jpg" alt="" loading="lazy"></button><b>고려대</b><span>지리교육과</span></li><li><button type="button" data-zoom="/certs/cau.jpg" data-cap="중앙대학교 도시계획·부동산학과 합격증" aria-label="중앙대학교 도시계획·부동산학과 합격증 크게 보기"><img src="/certs/cau.jpg" alt="" loading="lazy"></button><b>중앙대</b><span>도시계획<span class="pc2" style="font:inherit;margin:0">·<br>부동산학과</span></span></li><li><button type="button" data-zoom="/certs/kh.jpg" data-cap="경희대학교 지리학과(인문) 합격통지서" aria-label="경희대학교 지리학과(인문) 합격통지서 크게 보기"><img src="/certs/kh.jpg" alt="" loading="lazy"></button><b>경희대</b><span>지리학과</span></li></ul>
+    </section>
+    <section class="cstu s2">
+      <p class="cwho">최○서 학생 <small>효명고 · 고3 국어 수강</small></p>
+      <h2>약학대 2관왕</h2>
+      <p class="csubh">고려대까지 합격, 수시 3관왕</p>
+      <ul class="ccs"><li class=top><button type="button" data-zoom="/certs/ds.jpg" data-cap="덕성여자대학교 약학대학 합격통지서" aria-label="덕성여자대학교 약학대학 합격통지서 크게 보기"><img src="/certs/ds.jpg" alt="" loading="lazy"><i>진학 예정</i></button><b>덕성여대</b><span>약학대학</span></li><li><button type="button" data-zoom="/certs/cs.jpg" data-cap="조선대학교 약학과 합격증명서" aria-label="조선대학교 약학과 합격증명서 크게 보기"><img src="/certs/cs.jpg" alt="" loading="lazy"></button><b>조선대</b><span>약학과</span></li><li><button type="button" data-zoom="/certs/ku2.jpg" data-cap="고려대학교 사범대학 수학교육과 입학허가통지서" aria-label="고려대학교 사범대학 수학교육과 입학허가통지서 크게 보기"><img src="/certs/ku2.jpg" alt="" loading="lazy"></button><b>고려대</b><span>수학교육과</span></li></ul>
+    </section>
+    </div>
+    <a class="cbtn" href="tel:0316561130">재수 상담 031-656-1130</a>
+    <div class="cft"><button type="button" data-ctoday>오늘 하루 보지 않기</button><button type="button" data-cclose>닫기</button></div>
+  </div>
+</div>
+<div class="czoom" id="czoom" role="dialog" aria-modal="true" aria-label="합격증 크게 보기"><button type="button" aria-label="닫기">×</button><img alt=""><p></p></div>
+<script>
+{
+const cz=document.getElementById('czoom');
+document.getElementById('cong').addEventListener('click',e=>{const b=e.target.closest('[data-zoom]');if(!b)return;e.stopPropagation();const im=cz.querySelector('img');im.src=b.dataset.zoom;im.alt=b.dataset.cap+' (개인정보는 가림)';cz.querySelector('p').textContent=b.dataset.cap+' · 개인정보는 가렸습니다';cz.classList.add('open');cz.querySelector('button').focus()},true);
+cz.addEventListener('click',e=>{if(e.target===cz||e.target.closest('button'))cz.classList.remove('open')});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&cz.classList.contains('open')){e.stopImmediatePropagation();cz.classList.remove('open')}},true);
+}
+</script>
+<script>
+{
+const cg=document.getElementById('cong'),K='kernelPop_win2027_2';
+const d=new Date(),td=d.getFullYear()+'-'+(d.getMonth()+1)+'-'+d.getDate();
+let off=false;try{off=localStorage.getItem(K)===td}catch(_){}
+const shut=()=>{cg.classList.remove('open');document.removeEventListener('keydown',k,true)};
+const k=e=>{if(e.key==='Escape'){e.stopImmediatePropagation();shut()}};
+if(!off){setTimeout(()=>{cg.classList.add('open');document.addEventListener('keydown',k,true);cg.querySelector('.cbox').focus({preventScroll:true})},650)}
+cg.addEventListener('click',e=>{
+ if(e.target.closest('[data-ctoday]')){try{localStorage.setItem(K,td)}catch(_){}shut();return}
+ if(e.target===cg||e.target.closest('[data-cclose]'))shut();
+});
+}
+</script>
 <script src="/mobile.js?v=1" defer></script>
 </body>
 </html>
